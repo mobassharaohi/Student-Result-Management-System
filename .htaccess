@@ -1,0 +1,5 @@
+# keep SQL and config files from being downloaded
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
